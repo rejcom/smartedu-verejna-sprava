@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Praktická školení AI, Microsoft 365 a datových dovedností pro města, obce, kraje a jejich týmy.">
+  <meta name="theme-color" content="#f6f6ee">
+  <title>SmartEdu | Školení pro veřejnou správu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Přeskočit na obsah</a>
+  <header class="wrap top" id="nahoru">
+    <a class="brand" href="#nahoru"><span aria-hidden="true">✳</span>SmartEdu</a>
+    <nav aria-label="Hlavní navigace">
+      <a href="#kurzy">Školení</a><a href="#forma">Jak školíme</a><a href="#akreditace">Akreditace</a>
+    </nav>
+    <a class="button border" href="#kontakt">Poptat školení</a>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="uvod">
+      <div class="hero-copy">
+        <p class="eyebrow">Vzdělávání pro veřejnou správu</p>
+        <h1 id="uvod">Digitální dovednosti <em>pro váš úřad</em></h1>
+        <p>Praktická školení umělé inteligence, Microsoft 365, automatizace a práce s daty pro města, obce a kraje.</p>
+        <a class="button dark" href="#kurzy">Prohlédnout školení</a>
+      </div>
+      <figure>
+        <img src="workshop.webp" alt="Ilustrační fotografie praktického workshopu s lektorkou a účastníky u notebooků" width="1200" height="800" fetchpriority="high">
+        <figcaption>Prezenčně i živě online</figcaption>
+      </figure>
+    </section>
+    <div class="wrap">
+      <a class="accreditation-strip" href="#akreditace">
+        <span class="seal" aria-hidden="true">✓</span>
+        <span><strong>Akreditace vzdělávací instituce</strong><br>Ministerstvo vnitra</span>
+        <span class="number">AK/I-62/2026</span>
+      </a>
+    </div>
+    <section class="catalog section" id="kurzy">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><p class="eyebrow">Katalog školení</p><h2>Co se u nás naučíte</h2></div>
+          <p>Vyberte téma podle toho, co váš tým řeší v praxi. Termín a cenu domluvíme podle rozsahu a počtu účastníků.</p>
+        </div>
+        <div class="toolbar" hidden>
+          <div class="filters" role="group" aria-label="Témata školení">
+            <button type="button" data-filter="all" aria-pressed="true">Všechna školení</button>
+            <button type="button" data-filter="ai" aria-pressed="false">AI a Copilot</button>
+            <button type="button" data-filter="auto" aria-pressed="false">Automatizace</button>
+            <button type="button" data-filter="data" aria-pressed="false">Data</button>
+            <button type="button" data-filter="safe" aria-pressed="false">Bezpečnost</button>
+          </div>
+          <input id="search" type="search" aria-label="Hledat v katalogu školení" placeholder="Hledat školení">
+        </div>
+        <p class="empty" role="status" aria-live="polite" hidden></p>
+        <div class="courses">
+          <article class="course" data-category="ai">
+            <p class="tag">AI a Copilot</p>
+            <h3>AI v praxi úředníka</h3>
+            <p>Práce s texty, dokumenty, rešeršemi a prompty. Ověřování výstupů a bezpečné využití AI.</p>
+            <div class="course-bottom"><small>6 vyučovacích hodin · Prezenčně / online</small><a href="#kontakt" data-course="AI v praxi úředníka">Poptat školení</a></div>
+          </article>
+          <article class="course" data-category="ai">
+            <p class="tag">AI a Copilot</p>
+            <h3>Microsoft 365 Copilot Chat</h3>
+            <p>Efektivní zadávání úloh, analýza dokumentů a každodenní kancelářská práce.</p>
+            <div class="course-bottom"><small>6 vyučovacích hodin · Prezenčně / online</small><a href="#kontakt" data-course="Microsoft 365 Copilot Chat">Poptat školení</a></div>
+          </article>
+          <article class="course" data-category="ai">
+            <p class="tag">AI a Copilot</p>
+            <h3>Microsoft 365 Copilot</h3>
+            <p>Praktické využití Copilotu ve Wordu, Excelu, Outlooku, Teams a PowerPointu podle dostupných licencí.</p>
+            <div class="course-bottom"><small>8 vyučovacích hodin · Prezenčně / online</small><a href="#kontakt" data-course="Microsoft 365 Copilot">Poptat školení</a></div>
+          </article>
+          <article class="course" data-category="ai">
+            <p class="tag">AI a Copilot</p>
+            <h3>AI agenti a Copilot Studio</h3>
+            <p>Návrh a tvorba vlastního asistenta pro opakované úřední úlohy.</p>
+            <div class="course-bottom"><small>8 vyučovacích hodin · Prezenčně</small><a href="#kontakt" data-course="AI agenti a Copilot Studio">Poptat školení</a></div>
+          </article>
+          <article class="course" data-category="auto">
+            <p class="tag">Automatizace</p>
+            <h3>Power Automate</h3>
+            <p>Automatizace schvalování, upozornění a zpracování dokumentů.</p>
+            <div class="course-bottom"><small>8 vyučovacích hodin · Prezenčně</small><a href="#kontakt" data-course="Power Automate">Poptat školení</a></div>
+          </article>
+          <article class="course" data-category="auto">
+            <p class="tag">Automatizace</p>
+            <h3>Vibe coding – vlastní aplikace pomocí AI</h3>
+            <p>Vytvořte funkční prototyp aplikace bez předchozí znalosti programování. Testování, bezpečnost a pravidla nasazení.</p>
+            <div class="course-bottom"><small>8 vyučovacích hodin · Prezenčně</small><a href="#kontakt" data-course="Vibe coding – vlastní aplikace pomocí AI">Poptat školení</a></div>
+          </article>
+          <article class="course" data-category="data">
+            <p class="tag">Data</p>
+            <h3>Power BI pro veřejnou správu</h3>
+            <p>Od tabulkových dat k interaktivním reportům a přehledům pro rozhodování.</p>
+            <div class="course-bottom"><small>8 vyučovacích hodin · Prezenčně</small><a href="#kontakt" data-course="Power BI pro veřejnou správu">Poptat školení</a></div>
+          </article>
+          <article class="course" data-category="data">
+            <p class="tag">Data</p>
+            <h3>Excel a umělá inteligence</h3>
+            <p>Vzorce, analýzy, čištění dat a efektivní práce s tabulkami.</p>
+            <div class="course-bottom"><small>6 vyučovacích hodin · Prezenčně / online</small><a href="#kontakt" data-course="Excel a umělá inteligence">Poptat školení</a></div>
+          </article>
+          <article class="course" data-category="safe">
+            <p class="tag">Bezpečnost</p>
+            <h3>AI štít – digitální bezpečnost</h3>
+            <p>Praktické rozpoznávání phishingu, podvodů a rizik spojených s AI.</p>
+            <div class="course-bottom"><small>6 vyučovacích hodin · Prezenčně / online</small><a href="#kontakt" data-course="AI štít – digitální bezpečnost">Poptat školení</a></div>
+          </article>
+          <article class="course" data-category="safe">
+            <p class="tag">Bezpečnost</p>
+            <h3>Bezpečný stát – krizová komunikace</h3>
+            <p>Digitální nástroje pro krizovou komunikaci a modelové situace na úřadě.</p>
+            <div class="course-bottom"><small>6 vyučovacích hodin · Prezenčně</small><a href="#kontakt" data-course="Bezpečný stát – krizová komunikace">Poptat školení</a></div>
+          </article>
+          <article class="course" data-category="ai">
+            <p class="tag">AI a Copilot</p>
+            <h3>AI pro vedoucí pracovníky</h3>
+            <p>Řízení zavádění AI, odpovědnost, pravidla a rozvoj digitálních kompetencí týmu.</p>
+            <div class="course-bottom"><small>6 vyučovacích hodin · Prezenčně / online</small><a href="#kontakt" data-course="AI pro vedoucí pracovníky">Poptat školení</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="forma">
+      <p class="eyebrow">Formy výuky</p>
+      <h2>Jak školíme</h2>
+      <div class="formats">
+        <article><h3>U vás na úřadě</h3><p>Prezenční školení pro jeden tým. Cvičení přizpůsobíme vaší agendě a nástrojům, které používáte.</p></article>
+        <article><h3>Živě online</h3><p>Lektor vede skupinu v reálném čase. Účastníci si postupy rovnou vyzkoušejí a mohou se ptát.</p></article>
+        <article><h3>Otevřené workshopy</h3><p>Praktická výuka v menší skupině s vlastním notebookem. Aktuální možnosti sdělíme na vyžádání.</p></article>
+      </div>
+    </section>
+    <section class="wrap section accreditation" id="akreditace">
+      <div><p class="eyebrow">SmartEdu s.r.o.</p><h2>Akreditace instituce</h2></div>
+      <div><p>Ministerstvo vnitra rozhodnutím ze dne 30. listopadu 2026 udělilo společnosti SmartEdu s.r.o. akreditaci vzdělávací instituce pod číslem <strong>AK/I-62/2026</strong> podle zákona č. 312/2002 Sb.</p><p>Akreditace se vztahuje na vzdělávací instituci. Právní moc rozhodnutí zatím nemáme potvrzenou.</p></div>
+    </section>
+    <section class="contact section" id="kontakt">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">Poptávka školení</p>
+          <h2>Domluvme školení pro váš úřad</h2>
+          <p>Napište, jaké téma vás zajímá a pro kolik kolegů školení plánujete.</p>
+          <a href="mailto:rejthar@smartedu.eu">rejthar@smartedu.eu</a>
+        </div>
+        <form id="inquiry" hidden>
+          <label for="topic">Téma školení</label>
+          <input name="topic" id="topic" placeholder="Například AI v praxi úředníka">
+          <label for="organization">Úřad nebo organizace</label>
+          <input name="organization" id="organization" required autocomplete="organization">
+          <label for="message">Počet účastníků, forma a další požadavky</label>
+          <textarea name="message" id="message" rows="3"></textarea>
+          <button class="button lime" type="submit">Otevřít poptávku v e-mailu</button>
+          <p class="form-note">Poptávku odešlete ze své e-mailové aplikace.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot">
+    <a class="brand" href="#nahoru"><span aria-hidden="true">✳</span>SmartEdu</a>
+    <div><strong>SmartEdu s.r.o.</strong> · IČO 07294778<br>Klenovská 85, 340 21 Janovice nad Úhlavou · Datová schránka rdncnhb</div>
+  </footer>
+</body>
+</html>
