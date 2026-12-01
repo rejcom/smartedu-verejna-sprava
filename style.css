@@ -59,6 +59,9 @@ input,textarea{width:100%;padding:.65rem .85rem}
 .formats p{margin-top:.7rem}
 .accreditation{border-top:1px solid var(--line);align-items:start}
 .accreditation p+p{margin-top:.7rem}
+.clients{border-top:1px solid var(--line)}
+.client-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem;margin:1.5rem 0 0;padding:0;list-style:none}
+.client-list li{display:flex;align-items:center;padding:1rem 1.15rem;border:1px solid var(--line);border-radius:.85rem;background:var(--paper);font-weight:700}
 .contact{background:#252e20;color:white}
 .contact-grid{align-items:start}
 .contact p,.contact .eyebrow{color:#e1e9d4}
